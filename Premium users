@@ -25,7 +25,8 @@ local authorizedUsers = {
     "NothingIsGoat",
     "losstmymotivation",
     "ArchCHI3VE",
-    "elumyra"
+    "elumyra",
+    "STOK_BYDEDEALI"
 }
 
 -- Function to check if a username is in the authorized list
